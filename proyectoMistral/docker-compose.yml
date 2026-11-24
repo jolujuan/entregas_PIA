@@ -8,7 +8,7 @@ services:
     # Nombre del contenedor para el servicio
     container_name: chef_mistral
     # Imagen del contenedor, se obtiene de un repositorio de Docker Hub o de una imagen local
-    image: joserraprofesor/chef_mistral
+    image: jolujuan/chef_mistral
     # Mapeo de puertos, permitiendo acceder al servicio desde el puerto 5000 del host
     ports:
       - "5000:5000"
