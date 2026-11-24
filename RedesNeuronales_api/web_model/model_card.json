@@ -1,0 +1,40 @@
+{
+  "name": "celsius_fahrenheit",
+  "created": "2026-11-23T18:14:48+00:00",
+  "trained_with": {
+    "tensorflow": "2.21.0",
+    "numpy": "2.4.6"
+  },
+  "contract": {
+    "inputs": [
+      {
+        "name": "celsius_input",
+        "shape": [
+          "batch",
+          1
+        ],
+        "dtype": "tensor(float)"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "fahrenheit_output",
+        "shape": [
+          "batch",
+          1
+        ],
+        "dtype": "tensor(float)"
+      }
+    ]
+  },
+  "files": {
+    "modelo.onnx": {
+      "bytes": 2382,
+      "sha256": "1f4ad329fdfcfc25b359e17335137bae83e679f85df8ed28aac1245632036d0e"
+    },
+    "modelo.tflite": {
+      "bytes": 1812,
+      "sha256": "839f847a97065af07beeb63f82feafb46a810353c6178e2b6b76aa7cfd6003ae"
+    }
+  }
+}
